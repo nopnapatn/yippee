@@ -19,16 +19,16 @@ Google Sheets is the only persistent store. Concurrent writes are not guaranteed
 
 Copy `.env.example` to `.env.local` and fill in values. Never put private credentials in `NEXT_PUBLIC_*` variables.
 
-| Variable | Purpose |
-| --- | --- |
-| `GOOGLE_SHEETS_SPREADSHEET_ID` | Target spreadsheet ID |
-| `GOOGLE_SERVICE_ACCOUNT_EMAIL` | Service account email |
-| `GOOGLE_PRIVATE_KEY` | Service account private key, including escaped `\n` newlines |
-| `GOOGLE_CHAT_WEBHOOK_URL` | Google Chat Incoming Webhook URL (server-side only) |
-| `NEXT_PUBLIC_APP_NAME` | App name shown in the UI |
-| `NEXT_PUBLIC_COMPANY_NAME` | Company name shown in the UI |
-| `BASIC_AUTH_USER` | Basic Auth username for the domain. Defaults to `demo` |
-| `BASIC_AUTH_PASSWORD` | Basic Auth password for the domain. Defaults to `demo` |
+| Variable                       | Purpose                                                      |
+| ------------------------------ | ------------------------------------------------------------ |
+| `GOOGLE_SHEETS_SPREADSHEET_ID` | Target spreadsheet ID                                        |
+| `GOOGLE_SERVICE_ACCOUNT_EMAIL` | Service account email                                        |
+| `GOOGLE_PRIVATE_KEY`           | Service account private key, including escaped `\n` newlines |
+| `GOOGLE_CHAT_WEBHOOK_URL`      | Google Chat Incoming Webhook URL (server-side only)          |
+| `NEXT_PUBLIC_APP_NAME`         | App name shown in the UI                                     |
+| `NEXT_PUBLIC_COMPANY_NAME`     | Company name shown in the UI                                 |
+| `BASIC_AUTH_USER`              | Basic Auth username for the domain. Defaults to `demo`       |
+| `BASIC_AUTH_PASSWORD`          | Basic Auth password for the domain. Defaults to `demo`       |
 
 ## Setup
 
@@ -56,13 +56,8 @@ id | name | department | avatar
 
 Employee rows come from the Google Chat space members:
 
-| id | name | department | avatar |
-| --- | --- | --- | --- |
-| emp_neuw | Nopnapat Norasri | | |
-| emp_ina | Iyana Songklod | | |
-| emp_min | Nathasinee Peechaphand | | |
-| emp_pun | Spun Singnoi | | |
-| emp_chain | Thanaboriboon Chorkate Apipatsakul | | |
+| id  | name | department | avatar |
+| --- | ---- | ---------- | ------ |
 
 Copy the spreadsheet ID from the URL: `https://docs.google.com/spreadsheets/d/<SPREADSHEET_ID>/edit`.
 
@@ -142,7 +137,10 @@ All endpoints return:
 or
 
 ```json
-{ "success": false, "error": { "code": "VALIDATION_ERROR", "message": "Invalid request" } }
+{
+  "success": false,
+  "error": { "code": "VALIDATION_ERROR", "message": "Invalid request" }
+}
 ```
 
 - `GET /api/employees`

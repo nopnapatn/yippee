@@ -138,8 +138,8 @@ export function KudosBoard() {
 
   return (
     <div className="relative isolate min-h-full overflow-hidden">
-      <div className="kudos-blob top-[-80px] left-[-40px] size-64 bg-kudos-yellow" />
-      <div className="kudos-blob top-24 right-[-60px] size-72 bg-kudos-pink" />
+      <div className="kudos-blob -top-20 -left-10 size-64 bg-kudos-yellow" />
+      <div className="kudos-blob top-24 -right-15 size-72 bg-kudos-pink" />
       <div className="kudos-blob bottom-10 left-1/3 size-56 bg-kudos-blue" />
       <motion.main
         initial={reduceMotion ? false : { opacity: 0 }}
